@@ -12,7 +12,7 @@
 - Problemy z dekoratorami
 
 ## Co jako zespół chcielibyśmy zacząć robić?
-- Usystematyzować język commmitów, PRów -> może przejście na j. angielski?
+- Usystematyzować język commmitów, PRów -> przejście na j. angielski!
 - Zgłaszać więcej wątpliwości podczas gdy Scrum Master mówi (większy feedback)
 
 ## Co jako zespół powinniśmy przestać robić?
