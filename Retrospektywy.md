@@ -1,4 +1,4 @@
-# 18.12.2024
+# | 18.12.2024 |
 ## Co się udało w poprzednim sprincie?
 - Wszystkie zadania z Business Goals (ala rejestru produktu) zostały zrealizowane
 - Ładnie zorganizowano pracę na GitHub Projects i to bardzo pomagało
