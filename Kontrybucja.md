@@ -1,4 +1,3 @@
-# Kontrybucja
 ## Nazwy branch'y
 Dla każdego zadania mamy jakiś numerek np **[T01]** czyli numerek **01**.
 
