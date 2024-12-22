@@ -1,1 +1,1 @@
-Welcome to the json-tools-io2024 wiki!
+Witaj na wiki projektu json-tools-io2024!
